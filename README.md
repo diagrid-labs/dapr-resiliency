@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For a resiliency demo, see [dapr-resiliency-and-durable-execution](https://github.com/diagrid-labs/dapr-resiliency-and-durable-execution).
+
 # Dapr Resiliency Example
 
 ## Overview
